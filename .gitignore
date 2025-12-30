@@ -1,0 +1,33 @@
+# Игнорируем тяжелые бинарники и системный мусор
+*.tar.gz
+*.iso
+*.bin
+*.exe
+QtProject.conf
+PlasmaUserFeedback
+discoverrc
+kactivitymanagerdrc
+
+vesktop/
+spotify/
+spicetify/
+obs-studio/
+vlc/
+libreoffice/
+zoom.conf
+zoomus.conf
+TeamSpeak/
+VirtualBox/
+Xavion/
+libaccounts-glib/
+
+# Системные и временные файлы
+.config.broken/
+configstore/
+dconf/
+menus/
+mimeapps.list
+user-dirs.*
+
+helm/
+git/
